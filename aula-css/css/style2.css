@@ -1,0 +1,138 @@
+
+
+/*importando fontes externas*/
+@import url('https://fonts.googleapis.com/css2?family=Sirivennela&display=swap');
+
+body{
+    /* propiedade height(altura)*/
+    height: 300px;
+    /* propiedade background*/
+    background-color: #fff;
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    /* propiedade cor*/
+    color:#fff;
+    /* propiedade border*/
+    border: 5px;
+    border-radius: 30px;
+    /* propiedade background*/
+    background: rgb(0, 0, 0);
+    /* propiedade margin(espacamento externo entre os elementos) padding(espacamento interno dentro do elemento)*/
+    margin: 30px 70px 150px 20px;
+    padding: 20px;
+    /* propiedade texto*/
+    text-align: center;
+    letter-spacing:15px;
+    /*Fonte externa importada */
+    font-family: "Sirivennela", sans-serif;
+}
+
+p{
+    /* propiedade cor*/
+    color:black;
+    /* propiedade margin(espacamento externo entre os elementos) */
+    margin-left:30px;
+    margin-bottom: 60px;
+    /* propiedade texto*/
+    text-align:justify;
+    text-transform:uppercase;
+    text-indent:60px;
+    letter-spacing:0px;
+    line-height:1.8;
+    /* propiedade font(fontes de texto) */
+    font-family:'Times New Roman', Times, serif;
+    font-size:15px;
+    font-style:italic;
+}
+
+
+
+.botao{
+     /* propiedade margin(espacamento externo entre os elementos) */
+    margin-left: 35%;
+    color: white;
+    /* propiedade background*/
+    background: green;
+    /* propiedade cor*/
+    padding: 10px 15px;
+    /* propiedade border*/
+    border-radius:5px; 
+    /* propiedade texto*/
+    text-decoration: none;
+}
+
+.botao:hover{
+    /* propiedade background*/
+    background: blue;
+}
+
+.teste{
+    /* propiedade width(largura) height(altura)*/
+    max-width: 100%;
+    height:150px;
+    /* propiedade background*/
+    background:cyan;
+}
+
+a.botao1{
+    background:darkgreen;
+    color:#fff;
+    padding:10px;
+    text-decoration: none;
+    border:4px solid greenyellow;
+    border-radius: 10px;
+}
+
+a.botao1:hover{
+    background:rgb(19, 39, 19);
+    color:#fff;
+    padding:12px;
+    text-decoration: none;
+    border:4px solid greenyellow;
+    border-radius: 10px;
+}
+
+a.botao2{
+    text-decoration: none;
+    padding:10px;
+    border:5px double blue;
+    border-radius: 5px;
+    color: blue;
+}
+
+a.botao2:hover{
+    text-decoration: underline;
+    padding:8px;
+    background: blue;
+    color:white;
+}
+
+a.botao3{
+    color: black;
+    text-decoration: none;
+}
+
+a.botao3:hover{
+    color:red;
+    
+    border-bottom: 3px solid black;
+}
+
+a.botao4{
+    text-decoration: none;
+    color: blue;
+    font-size: 14px;
+}
+
+a.botao4:hover{
+    font-weight:bold ;
+    font-size: 22px;
+}
+
+a.botao5{
+    /*propiedade cursor*/
+    cursor: wait;
+}
